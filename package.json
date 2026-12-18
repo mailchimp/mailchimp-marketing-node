@@ -1,7 +1,7 @@
 {
   "name": "@mailchimp/mailchimp_marketing",
-  "version": "3.0.80",
-  "description": "The official Node client library for the Mailchimp Marketing API",
+  "version": "3.0.81",
+  "description": "This package has been deprecated. Please migrate to @mailchimp-dev/mailchimp-marketing.",
   "license": "Apache 2.0",
   "main": "src/index.js",
   "scripts": {

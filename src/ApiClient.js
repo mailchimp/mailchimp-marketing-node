@@ -47,7 +47,7 @@ var VerifiedDomains = require('./api/VerifiedDomainsApi');
 
 /**
  * @module ApiClient
- * @version 3.0.80
+ * @version 3.0.81
  */
 
 /**
