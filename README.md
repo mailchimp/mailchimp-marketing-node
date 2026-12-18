@@ -6,7 +6,14 @@
 
 # Mailchimp Marketing – Node.js
 
-The official Node.js client library for the Mailchimp Marketing API
+> [!WARNING]
+> This library is no longer maintained and won't receive updates. Use the new Mailchimp Marketing SDK, `@mailchimp-dev/mailchimp-marketing`, instead. Its source is in [mailchimp/mailchimp-marketing-typescript-sdk](https://github.com/mailchimp/mailchimp-marketing-typescript-sdk).
+>
+> ```shell
+> npm install @mailchimp-dev/mailchimp-marketing
+> ```
+>
+> The new SDK has a different API from this library, so moving to it means updating your code. See its [README](https://github.com/mailchimp/mailchimp-marketing-typescript-sdk#readme) and the [package page](https://www.npmjs.com/package/@mailchimp-dev/mailchimp-marketing) for usage.
 
 ## Installation
 
